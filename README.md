@@ -1,15 +1,17 @@
 # Altium Designer Component Library
 
-A personal library of schematic symbols and PCB footprints for electronics hardware design in Altium Designer.
+My personal Altium Designer library of schematic symbols and PCB footprints for electronics hardware design.
+
+## Library Files
+
+| File | Description |
+| --- | --- |
+| [UK_Library_SCH.SchLib](UK_Library_SCH.SchLib) | Schematic symbols |
+| [UK_Library_PCB.PcbLib](UK_Library_PCB.PcbLib) | PCB footprints |
+| [UK_Library.LibPkg](UK_Library.LibPkg) | Altium library package |
 
 ## Usage
 
-Open the relevant library files in Altium Designer and select the components required for your project.
+Download the library files and open them in Altium Designer. You can use the schematic and PCB libraries separately or compile the library package into an integrated library.
 
-## Design verification
-
-Before using a component in production, verify its pin mapping, package dimensions, pad geometry and manufacturer datasheet against the intended part.
-
-## Author
-
-[Uğur Keleş](https://github.com/uqurkeles) · [Engineering portfolio](https://ugurkeles.vercel.app)
+Before using a component in a design, check its pin mapping, footprint dimensions and pad geometry against the manufacturer's datasheet.
